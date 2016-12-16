@@ -1,0 +1,1 @@
+[SHA checksum](http://onlinemd5.com/)
