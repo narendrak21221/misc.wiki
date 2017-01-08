@@ -1,0 +1,1 @@
+cd -  sends you to previous directory
